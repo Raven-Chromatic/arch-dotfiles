@@ -1,0 +1,48 @@
+format = """
+[░▒▓](bg:#1F1F28 fg:#363646)\
+[$directory](bg:#363646 fg:#7FB4CA)\
+[▓▒░](fg:#363646 bg:#2A2A37)\
+[$git_branch$git_status](bg:#2A2A37 fg:#E6C384)\
+[▓▒░](fg:#2A2A37 bg:#1F1F28)\
+$python\
+$fill\
+$cmd_duration\
+[ $time ](fg:#727169)\
+\n$character"""
+
+[directory]
+style = "bg:#363646 fg:#7FB4CA"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncate_to_repo = false
+
+[git_branch]
+style = "bg:#2A2A37 fg:#E6C384"
+format = "[ $symbol$branch ]($style)"
+symbol = " "
+
+[git_status]
+style = "bg:#2A2A37 fg:#C34043"
+format = "[$all_status$ahead_behind]($style)"
+
+[python]
+format = "[ $symbol$version ]($style)"
+style = "fg:#957FB8"
+symbol = " "
+
+[fill]
+symbol = " "
+
+[cmd_duration]
+format = "[ $duration](fg:#727169)"
+min_time = 2_000
+
+[time]
+disabled = false
+format = "[$time]($style)"
+style = "fg:#727169"
+time_format = "%H:%M"
+
+[character]
+success_symbol = "[❯](fg:#98BB6C)"
+error_symbol = "[❯](fg:#C34043)"

@@ -1,0 +1,47 @@
+window {
+    background-color: #1F1F28;
+    border: 1px solid #658594;
+    border-radius: 8px;
+    font-family: "FiraCode Nerd Font";
+    font-size: 14px;
+}
+
+#input {
+    background-color: #2A2A37;
+    color: #DCD7BA;
+    border: 1px solid #363646;
+    border-radius: 4px;
+    padding: 8px;
+    margin: 8px;
+}
+
+#input:focus {
+    border-color: #7FB4CA;
+}
+
+#outer-box {
+    padding: 8px;
+}
+
+#scroll {
+    margin: 4px;
+}
+
+#entry {
+    padding: 6px 8px;
+    border-radius: 4px;
+    color: #DCD7BA;
+}
+
+#entry:selected {
+    background-color: #2A2A37;
+    color: #7FB4CA;
+}
+
+#text {
+    color: #DCD7BA;
+}
+
+#text:selected {
+    color: #7FB4CA;
+}

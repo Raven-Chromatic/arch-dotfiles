@@ -1,0 +1,2 @@
+2026-06-28 00:53:15 UTC [ERROR] app: system keychain is unavailable; token was saved to the plaintext fallback credential store
+2026-06-28 00:53:15 UTC [ERROR] tui: system keychain is unavailable; token was saved to the plaintext fallback credential store
